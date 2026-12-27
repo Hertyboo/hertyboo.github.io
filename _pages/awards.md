@@ -16,6 +16,7 @@ author_profile: true
 </p>
 
 - **Best Graduate Teaching Assistant** - Purdue Polytechnic Institute Nominee
+  
    - Nominated as the Best Teaching Assistant from Purdue Polytechnic Institute                            
 ---
 
